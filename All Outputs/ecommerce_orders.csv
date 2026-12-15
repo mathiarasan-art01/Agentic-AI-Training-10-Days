@@ -1,0 +1,11 @@
+order_id,order_date,city,category,order_amount,discount_pct,delivery_days
+1001,2026-11-01,chennai,Electronics,₹1250,10.0,3
+1002,2026-11-01,Chennai ,Apparel,$850,,4
+1003,2026-11-02,CHN,Home,"₹2,400",15.0,5
+1002,2026-11-01,Chennai ,Apparel,$850,,4
+1004,2026-11-03,Bengaluru,Electronics,"₹4,900",5.0,-2
+1005,2026-11-04,Coimbatore,Books,₹450,0.0,2
+1006,2026-11-05,chennai,Apparel,"₹1,600",20.0,6
+1007,2026-11-06,Bengaluru,Home,"₹18,500",25.0,4
+1008,2026-11-07,Coimbatore,Electronics,"₹3,100",,3
+1009,2026-11-08,CHN,Books,₹620,10.0,2

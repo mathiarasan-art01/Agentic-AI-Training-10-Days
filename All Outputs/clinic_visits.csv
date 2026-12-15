@@ -1,0 +1,11 @@
+visit_id,visit_date,department,patient_age,wait_minutes,consultation_fee,visit_type
+V01,2026-11-02,Cardiology,54,25,800,Scheduled
+V02,2026-11-02,Pediatrics,8,40,500,Walk-in
+V03,2026-11-03,Orthopedics,-4,15,650,Scheduled
+V04,2026-11-04,Cardiology,145,N/A,900,Emergency
+V02,2026-11-02,Pediatrics,8,40,500,Walk-in
+V05,2026-11-06,Dermatology,31,18,600,Scheduled
+V06,2026-11-09,Pediatrics,12,55,550,Walk-in
+V07,2026-11-10,Orthopedics,67,30,1200,
+V08,2026-11-11,Dermatology,24,12,500,Scheduled
+V09,2026-11-12,Cardiology,46,70,2500,Emergency

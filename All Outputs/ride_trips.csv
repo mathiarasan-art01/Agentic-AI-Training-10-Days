@@ -1,0 +1,11 @@
+trip_id,pickup_time,zone,distance_km,duration_mins,fare_inr,payment_mode
+T101,2026-11-10 08:15:00,Airport,18.5,38,520.0,upi
+T102,2026-11-10 09:05:00,Downtown,4.2,16,145.0,UPI
+T103,2026-11-10 11:30:00,Tech Park,0.0,10,90.0,Card
+T101,2026-11-10 08:15:00,Airport,18.5,38,520.0,upi
+T104,2026-11-10 14:20:00,Downtown,7.8,24,210.0,Upi 
+T105,2026-11-10 18:10:00,Airport,22.0,62,1650.0,Card
+T106,2026-11-10 19:45:00,Tech Park,9.4,35,,Cash
+T107,2026-11-10 21:00:00,Suburbs,12.1,28,295.0,Wallet
+T108,2026-11-10 22:15:00,Downtown,5.5,14,160.0,UPI
+T109,2026-11-10 08:45:00,Tech Park,6.3,29,340.0,Card

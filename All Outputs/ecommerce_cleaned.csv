@@ -1,0 +1,10 @@
+order_id,order_date,city,order_amount,discount_pct,delivery_days,delivery_scaled,category_Apparel,category_Books,category_Electronics,category_Home
+1001,2026-11-01,Chennai,1250,10.0,3.0,0.25,0,0,1,0
+1002,2026-11-01,Chennai,850,0.0,4.0,0.5,1,0,0,0
+1003,2026-11-02,Chennai,2400,15.0,5.0,0.75,0,0,0,1
+1004,2026-11-03,Bengaluru,4900,5.0,3.5,0.375,0,0,1,0
+1005,2026-11-04,Coimbatore,450,0.0,2.0,0.0,0,1,0,0
+1006,2026-11-05,Chennai,1600,20.0,6.0,1.0,1,0,0,0
+1007,2026-11-06,Bengaluru,6475,25.0,4.0,0.5,0,0,0,1
+1008,2026-11-07,Coimbatore,3100,0.0,3.0,0.25,0,0,1,0
+1009,2026-11-08,Chennai,620,10.0,2.0,0.0,0,1,0,0

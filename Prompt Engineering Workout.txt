@@ -1,0 +1,1048 @@
+ DAY 5 - Agentic AI
+
+PROMPT ENGINEERING TASK : (By using ChatGPT)
+	
+
+-> Zero Shot Prompting
+
+
+Q : Define Agentic AI ? 
+
+
+
+
+
+\\## \\\*\\\*What is Agentic AI?\\\*\\\*
+
+
+
+
+
+
+
+\\\*\\\*Agentic AI (Agentic Artificial Intelligence)\\\*\\\* is an advanced type of AI system that can \\\*\\\*think, plan, make decisions, and take actions autonomously to achieve a specific goal with minimal human intervention.\\\*\\\*
+
+
+
+
+
+
+
+In simple words:
+
+
+
+
+
+
+
+Agentic AI doesn't just answer questions like traditional AI. It can understand a goal, decide what steps are needed, use tools, perform tasks, check results, and improve its actions.
+
+
+
+
+
+
+
+\\### \\\*\\\*1. How does Agentic AI work?\\\*\\\*
+
+
+
+
+
+
+
+\\\[Agentischer KI-Workflow erklärt: Wie er die Automatisierung verändert](https://images.openai.com/static-rsc-4/uwxDJYWuqAHcZTrMKk6loCng-eldVuyb4oecfKh88hwXn7cZ9xGJkrxU\\\_X4stb-sonF78DEOK0hNI93Q9Eiqb30sUjw5ARc2Pr4lN0\\\_-ohqW4vnwr6nAsV\\\_FNy\\\_w8jlxjz2qM8GrNwwzVUL6544vhV-BRTqLaizwdSvUEStLO0M?purpose=inline)
+
+
+
+
+
+
+
+\\\[recoverit.wondershare.de](https://recoverit.wondershare.de/what-is/agentic-ai-workflow.html?utm\\\_source=chatgpt.com)
+
+
+
+
+
+
+
+Agentic AI generally follows these steps:
+
+
+
+
+
+
+
+1\\. \\\*\\\*Perception:\\\*\\\* Understands the user's request or environment.
+
+
+
+2\\. \\\*\\\*Planning:\\\*\\\* Breaks the goal into smaller tasks.
+
+
+
+3\\. \\\*\\\*Reasoning:\\\*\\\* Decides the best way to complete each task.
+
+
+
+4\\. \\\*\\\*Action:\\\*\\\* Executes tasks using tools, APIs, databases, or software.
+
+
+
+5\\. \\\*\\\*Observation:\\\*\\\* Checks the results of its actions.
+
+
+
+6\\. \\\*\\\*Learning / Improvement:\\\*\\\* Uses feedback to improve its next actions.
+
+
+
+
+
+
+
+\\### \\\*\\\*2. Real-world example\\\*\\\*
+
+
+
+
+
+
+
+\\\*\\\*Task: Organize a college technical event.\\\*\\\*
+
+
+
+
+
+
+
+Imagine asking an Agentic AI:
+
+
+
+
+
+
+
+"Organize a technical event for 100 students."
+
+
+
+
+
+
+
+It can:
+
+
+
+
+
+
+
+\\- Research suitable event topics.
+
+
+
+\\- Prepare an event schedule.
+
+
+
+\\- Create registration forms.
+
+
+
+\\- Send invitation emails (with permission).
+
+
+
+\\- Track student registrations.
+
+
+
+\\- Generate participation reports.
+
+
+
+
+
+
+
+It performs multiple connected tasks instead of simply providing instructions.
+
+
+
+
+
+
+
+\\### \\\*\\\*3. Difference between Traditional AI and Agentic AI\\\*\\\*
+
+
+
+
+
+
+
+| Traditional AI                    | Agentic AI                               |
+
+
+
+| --------------------------------- | ---------------------------------------- |
+
+
+
+| Responds to prompts               | Works towards goals                      |
+
+
+
+| Mainly generates answers          | Plans and executes actions               |
+
+
+
+| Usually performs individual tasks | Handles multiple connected tasks         |
+
+
+
+| Human guides each step            | Can work autonomously within permissions |
+
+
+
+| Limited decision-making           | Dynamic decision-making                  |
+
+
+
+
+
+
+
+\\### \\\*\\\*4. Technologies used in Agentic AI\\\*\\\*
+
+
+
+
+
+
+
+\\- \\\*\\\*LLMs:\\\*\\\* GPT, Claude, Gemini
+
+
+
+\\- \\\*\\\*Machine Learning:\\\*\\\* Prediction and pattern recognition
+
+
+
+\\- \\\*\\\*NLP:\\\*\\\* Understanding human language
+
+
+
+\\- \\\*\\\*APIs:\\\*\\\* Connecting external applications
+
+
+
+\\- \\\*\\\*Python:\\\*\\\* Developing AI agents
+
+
+
+\\- \\\*\\\*RAG:\\\*\\\* Retrieving external knowledge
+
+
+
+\\- \\\*\\\*Multi-Agent Systems:\\\*\\\* Multiple AI agents working together.
+
+
+
+
+
+
+
+\\### \\\*\\\*5. Agentic AI vs AI Agents\\\*\\\*
+
+
+
+
+
+
+
+\\- \\\*\\\*AI Agent:\\\*\\\* An individual intelligent system that performs tasks.
+
+
+
+\\- \\\*\\\*Agentic AI:\\\*\\\* The broader approach of building AI systems that can independently plan and execute tasks to achieve goals.
+
+
+
+
+
+
+
+\\### \\\*\\\*6. Simple example in Python\\\*\\\*
+
+
+
+
+
+
+
+```
+
+
+
+goal = "Develop a student management system"tasks = \\\[    "Analyze requirements",    "Design database",    "Develop frontend",    "Develop backend",    "Test the application"]print("Goal:", goal)for task in tasks:    print("Executing:", task)print("Project completed!")
+
+
+
+```
+
+
+
+
+
+
+
+\\\*Note: This is a basic Python simulation of task planning, not a real autonomous AI agent.\\\*
+
+
+
+
+
+
+
+\\\*\\\*Important definition for interviews\\\*\\\*
+
+
+
+
+
+
+
+"Agentic AI is an advanced AI approach in which intelligent agents autonomously perceive their environment, reason, plan, make decisions, and execute actions using available tools to achieve specific goals with minimal human intervention."
+
+
+
+
+
+
+
+\\\*\\\*Buddy, remember this one line:\\\*\\\*
+
+
+
+
+
+
+
+Traditional AI tells you \\\*what to do\\\*. Agentic AI can actually \\\*plan how to do it and take action\\\*. 🚀
+
+
+
+
+
+
+
+
+
+
+
+-> One Shot Prompting
+
+ Q : what is Agentic AI and its types  ?  Give me a format like in notes?
+
+
+
+
+
+
+
+\\# \\\*\\\*AGENTIC AI\\\*\\\*
+
+
+
+
+
+
+
+\\## \\\*\\\*1. Definition of Agentic AI\\\*\\\*
+
+
+
+
+
+
+
+\\\*\\\*Agentic AI\\\*\\\* is a type of Artificial Intelligence (AI) that can independently understand a task, make decisions, plan steps, and take actions to achieve a specific goal with minimal human intervention.
+
+
+
+
+
+
+
+\\\*\\\*Example:\\\*\\\* An AI travel assistant that independently searches for flights, compares prices, selects hotels, and prepares a travel plan.
+
+
+
+
+
+
+
+\\## \\\*\\\*2. Characteristics of Agentic AI\\\*\\\*
+
+
+
+
+
+
+
+1\\. \\\*\\\*Autonomy:\\\*\\\* Works independently without continuous human instructions.
+
+
+
+2\\. \\\*\\\*Decision Making:\\\*\\\* Makes decisions based on the given situation.
+
+
+
+3\\. \\\*\\\*Planning:\\\*\\\* Creates step-by-step plans to achieve goals.
+
+
+
+4\\. \\\*\\\*Learning:\\\*\\\* Improves its performance using feedback and experience.
+
+
+
+5\\. \\\*\\\*Action:\\\*\\\* Performs tasks automatically using available tools.
+
+
+
+6\\. \\\*\\\*Adaptability:\\\*\\\* Changes its approach according to the situation.
+
+
+
+
+
+
+
+\\## \\\*\\\*3. Types of Agentic AI\\\*\\\*
+
+
+
+
+
+
+
+There are six commonly discussed architectural types of AI agents.
+
+
+
+
+
+
+
+\\\[AI Agent Yaratish Xizmati | Innosoft – Sun'iy Intellekt](https://images.openai.com/static-rsc-4/HoaO3Am4bdZt5pj6Ax05-8IzQbvMnho8rCfHNuPXwgOVezWQbhKqjIcQ8BOH4fbVwQntjZp9SEFQMKGeOu7lcmMaMzi8aNL0tXANbPInumDPQsZohLZHAWWe8rK-iGmtJ3EcGpiLQmXkEadCSLRd-ReU9TpS-FCPPmLyX1j4edw?purpose=inline)
+
+
+
+
+
+
+
+\\\*\\\*1. Single-Agent AI\\\*\\\*
+
+
+
+
+
+
+
+A single AI agent independently performs tasks and achieves a specific goal.
+
+
+
+
+
+
+
+\\\*Example:\\\* AI chatbot, personal AI assistant.
+
+
+
+
+
+
+
+\\\[Agentic AI vs Generative AI: What Enterprises Need to Know](https://images.openai.com/static-rsc-4/-lqAoW9CEqGr2KW-Qwvx3XzpiPbIb0R56sYcpXGoHkQmeCax\\\_mVuxi\\\_bm-FxEyBiMhSA\\\_qn7WnrgA-6N1-hSWony4e4kEAWN4LEcXlsY7Lw3gLP6FQfSa0a-ZdUrQ12\\\_2AvM\\\_GrPvZ84egUKNT2W15--FXUC9U3hJb4j\\\_GS8h5I?purpose=inline)
+
+
+
+
+
+
+
+\\\*\\\*2. Multi-Agent AI\\\*\\\*
+
+
+
+
+
+
+
+Multiple AI agents work together to solve complex problems by sharing information and responsibilities.
+
+
+
+
+
+
+
+\\\*Example:\\\* Multiple AI agents managing a smart city.
+
+
+
+
+
+
+
+\\\[OpenClaw Use Cases: 40+ Ways to Automate Your Work](https://images.openai.com/static-rsc-4/a2hbnHzoGrtWV7lksfpm7qVGyJIleg\\\_IiGHMH4y3o8\\\_KqJqMfn5Y9Zb\\\_X6qSpfch5z6UnAxal8O5Z\\\_bio2CilYV2ubGxT-YjUsvged3Z513E02Bpy9iKrCDZieqqvIV-2JWFh4Hl4cxijqttsd1GEmx3lqhTZLnWbKyKQ8UTU2A?purpose=inline)
+
+
+
+
+
+
+
+\\\*\\\*3. Hierarchical Agentic AI\\\*\\\*
+
+
+
+
+
+
+
+Agents are arranged in different levels, where a main agent assigns tasks to other agents.
+
+
+
+
+
+
+
+\\\*Example:\\\* Manager AI assigning tasks to research and coding agents.
+
+
+
+
+
+
+
+\\\[artificial Intelligence unit1 ppt (1).ppt](https://images.openai.com/static-rsc-4/KhUotVJ0U3xyvkbv5-23mDr9zhrbCBrOaK6nVkUXz3ppQS8wakElLie4wwRavD0IfmB-vEDF2rYs\\\_O8MniJYASsMOChszQ2MsgaoIUgGfJCoQkSYnGzizAoeYZ\\\_hAGj\\\_I-et4FQsJdNEtYgFMZmWek\\\_rdc4b-UJKMGyn1LjXzSw?purpose=inline)
+
+
+
+
+
+
+
+\\\*\\\*4. Reactive AI Agent\\\*\\\*
+
+
+
+
+
+
+
+Responds immediately to changes in the environment based on current inputs.
+
+
+
+
+
+
+
+\\\*Example:\\\* AI system detecting obstacles in a self-driving car.
+
+
+
+
+
+
+
+\\\[Quiz: Reactive vs Deliberative Agents - Quizzly.ai](https://images.openai.com/static-rsc-4/1E1B-O0aem4RKqHuxAnSiYTnhOVA7oZs6v0xZulxf3BEhlGdBPduFnT1ur8Rw-6Fez9kXfmnL2xW82387Xm6LRoPr22iMaGcTka\\\_iFDjMlqa4JdqpKELk\\\_nYHAjjvBuIn2kbPxNnxLcW5jtVMbQ8kiai1wBsJNcBakfHRK4O7Wg?purpose=inline)
+
+
+
+
+
+
+
+\\\*\\\*5. Deliberative AI Agent\\\*\\\*
+
+
+
+
+
+
+
+Analyzes information, plans actions, and makes decisions before performing a task.
+
+
+
+
+
+
+
+\\\*Example:\\\* AI planning the shortest route for delivery.
+
+
+
+
+
+
+
+\\\[PPT - Introduction to AI Robotics Chapter 7. The Hybrid Deliberative/Reactive Paradigm 2012. 11. 14 PowerPoint Presentation - ID:1966665](https://images.openai.com/static-rsc-4/cluqHZSk\\\_kcal7-h5Af1JvaitcIPbB-9KhsKQc3Qzr5zuLgNf9tLN6-iU7M26SO00yn41Pe1RvGzoetseWQF0JMIDSbe3el4pcgIJbHE2enbpBG4zY3fvVrmodilZXBdJxBkmoKpW\\\_HMWtr8dD0U\\\_meTvc-OYOUpCYAtN0PDePI?purpose=inline)
+
+
+
+
+
+
+
+\\\*\\\*6. Hybrid AI Agent\\\*\\\*
+
+
+
+
+
+
+
+Combines reactive and deliberative approaches to make decisions and perform actions efficiently.
+
+
+
+
+
+
+
+\\\*Example:\\\* A self-driving car that plans routes and reacts to sudden obstacles.
+
+
+
+
+
+
+
+\\## \\\*\\\*4. Applications of Agentic AI\\\*\\\*
+
+
+
+
+
+
+
+1\\. Healthcare – Medical assistance and patient monitoring.
+
+
+
+2\\. Education – Personalized AI tutors.
+
+
+
+3\\. Banking – Fraud detection and financial assistance.
+
+
+
+4\\. Transportation – Autonomous vehicles.
+
+
+
+5\\. Business – Automated customer support.
+
+
+
+6\\. Software Development – AI coding assistants.
+
+
+
+
+
+
+
+\\## \\\*\\\*5. Advantages of Agentic AI\\\*\\\*
+
+
+
+
+
+
+
+\\- Reduces human workload.
+
+
+
+\\- Saves time and improves productivity.
+
+
+
+\\- Performs complex tasks automatically.
+
+
+
+\\- Supports better decision-making.
+
+
+
+\\- Works continuously with minimal supervision.
+
+
+
+
+
+
+
+\\## \\\*\\\*6. Disadvantages of Agentic AI\\\*\\\*
+
+
+
+
+
+
+
+\\- High development cost.
+
+
+
+\\- Security and privacy risks.
+
+
+
+\\- May make incorrect decisions.
+
+
+
+\\- Requires monitoring and control.
+
+
+
+\\- Depends on data and available tools.
+
+
+
+
+
+
+
+\\## \\\*\\\*7. Working Process of Agentic AI\\\*\\\*
+
+
+
+
+
+
+
+\\\*\\\*1. Goal / Input\\\*\\\*
+
+
+
+
+
+
+
+Understand the user's task
+
+
+
+
+
+
+
+\\\*\\\*2. Planning\\\*\\\*
+
+
+
+
+
+
+
+Create a step-by-step plan
+
+
+
+
+
+
+
+\\\*\\\*3. Decision Making\\\*\\\*
+
+
+
+
+
+
+
+Choose the best action
+
+
+
+
+
+
+
+\\\*\\\*4. Action / Execution\\\*\\\*
+
+
+
+
+
+
+
+Perform the task using tools
+
+
+
+
+
+
+
+\\\*\\\*5. Feedback / Learning\\\*\\\*
+
+
+
+
+
+
+
+Evaluate results and improve
+
+
+
+
+
+
+
+\\## \\\*\\\*8. Conclusion\\\*\\\*
+
+
+
+
+
+
+
+Agentic AI is an advanced form of Artificial Intelligence that can independently plan, decide, and execute tasks to achieve specific goals. It makes AI systems more autonomous, intelligent, and efficient.
+
+
+
+
+
+
+
+\\\*\\\*Important point to remember for exams:\\\*\\\*
+
+
+
+
+
+
+
+Traditional AI mainly responds to user instructions, whereas Agentic AI can plan and execute multiple steps to achieve a goal autonomously.
+
+
+
+
+
+
+
+\\\*Note: These six types describe commonly used agent architectures and approaches; different textbooks may classify AI agents differently.\\\*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-> CTRO Method Prompting
+
+
+Q : Think a role like you are an college professor to explain the 10th grade students that explain briefly about the Agentic AI. Explain short and easy words to understand in their level of understanding. and provide a one page handwritten notes in jpeg format.
+
+
+
+
+
+
+
+
+
+
+
+Agentic AI – Easy Explanation for 10th Grade Students
+
+
+
+Imagine you have a personal assistant who can think, make decisions, plan tasks, and complete work automatically. That is the basic idea of Agentic AI.
+
+
+
+1\\. What is Agentic AI?
+
+
+
+Agentic AI is a type of Artificial Intelligence (AI) that can understand a goal, plan the steps, make decisions, and perform tasks with less human help.
+
+
+
+
+
+
+
+In simple words: Agentic AI is AI that doesn't just answer questions; it can also take action to complete a task.
+
+
+
+2\\. Simple real-life example
+
+
+
+Imagine you ask an AI:
+
+
+
+
+
+
+
+"Plan my birthday party."
+
+
+
+
+
+
+
+A normal AI might give you some ideas.
+
+
+
+
+
+
+
+But an Agentic AI can:
+
+
+
+1\\. Understand your request.
+
+
+
+2\\. Make a party plan.
+
+
+
+3\\. Suggest food and decorations.
+
+
+
+4\\. Prepare a guest list.
+
+
+
+5\\. Organize the tasks.
+
+
+
+It works towards completing your goal.
+
+
+
+3\\. How does Agentic AI work?
+
+
+
+\\- Understand: Understands what we want.
+
+
+
+\\- Plan: Decides what steps are needed.
+
+
+
+\\- Act: Performs the tasks.
+
+
+
+\\- Learn: Uses feedback to improve its next actions.
+
+
+
+4\\. Where is Agentic AI used?
+
+
+
+\\- Education – Helps students learn.
+
+
+
+\\- Healthcare – Supports hospital tasks.
+
+
+
+\\- Business – Helps manage daily work.
+
+
+
+\\- Banking – Assists with customer services.
+
+
+
+\\- Robotics – Helps robots perform tasks.
+
+
+
+5\\. Difference between Normal AI and Agentic AI
+
+
+
+Normal AI	Agentic AI
+
+
+
+Answers questions	Completes tasks
+
+
+
+Responds to instructions	Plans and takes action
+
+
+
+Mostly gives information	Works towards a goal
+
+
+Remember: Normal AI gives you an answer. Agentic AI works towards achieving your goal.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

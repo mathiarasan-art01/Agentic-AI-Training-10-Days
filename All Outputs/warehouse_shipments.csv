@@ -1,0 +1,11 @@
+shipment_id,arrival_date,warehouse_region,supplier_tier,units_received,unit_cost,lead_time_days
+SH01,2026-08-14,South,Tier 1,200,150,4
+SH02,2026-08-22,S-Region,Tier 2,120,220,7
+SH03,2026-09-05,south,Tier 3,-15,100,6
+SH02,2026-08-22,S-Region,Tier 2,120,220,7
+SH04,2026-09-18,North,Tier 1,350,180,3
+SH05,2026-10-03,West,Tier 2,180,250,28
+SH06,2026-10-15,North,Tier 3,90,null,9
+SH07,2026-11-02,West,Tier 1,260,140,5
+SH08,2026-11-14,South,Tier 2,150,200,6
+SH09,2026-11-25,North,Tier 1,310,175,4

@@ -1,0 +1,8 @@
+item,unit_price,units_sold,item_total,high_volume
+Laptop,45000,5,225000,False
+Mouse,500,15,7500,True
+Keyboard,1200,12,14400,True
+Monitor,12000,8,96000,False
+Mouse,500,20,10000,True
+Headphones,2500,10,25000,True
+Keyboard,1200,6,7200,False

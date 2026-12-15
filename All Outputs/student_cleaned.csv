@@ -1,0 +1,10 @@
+student_id,exam_week,study_hours_weekly,attendance_pct,quiz_score,submission_status,study_hours_zscore,track_Cloud,track_Data Science,track_Unknown,track_Web Dev,performance_grade
+S01,1,8.5,92,78.0,On-Time,0.051520388977932347,0,1,0,0,Good
+S02,1,6.0,85,72.0,On-Time,-0.8758466126248472,0,0,0,1,Average
+S03,1,10.0,96,88.0,On-Time,0.6079405899396001,1,0,0,0,Good
+S04,2,12.0,95,78.0,Late,1.3498341912218237,0,1,0,0,Good
+S05,2,8.75,78,64.0,Late,0.1442570891382103,0,0,0,1,Average
+S06,2,4.5,70,78.0,Missing,-1.4322668135865149,0,0,1,0,Good
+S07,3,9.0,90,84.0,On-Time,0.23699378929848824,1,0,0,0,Good
+S08,3,11.5,88,91.0,On-Time,1.1643607909012679,0,1,0,0,Excellent
+S09,3,5.0,82,69.0,Late,-1.246793413265959,0,0,0,1,Average

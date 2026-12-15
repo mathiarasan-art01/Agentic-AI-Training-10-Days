@@ -1,0 +1,11 @@
+order_id;city;quantity;unit_price
+101;Chennai;2;500
+102;Mumbai;3;400
+103;Chennai;4;250
+104;Bangalore;2;800
+105;Mumbai;5;300
+106;Bangalore;3;500
+107;Chennai;1;1000
+108;Mumbai;2;600
+109;Bangalore;4;250
+110;Chennai;3;400

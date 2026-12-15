@@ -1,0 +1,11 @@
+student_id,exam_week,track,study_hours_weekly,attendance_pct,quiz_score,submission_status
+S01,1,Data Science,8.5,92%,78.0,On-Time
+S02,1,Web Dev,6.0,85%,72.0,On-Time
+S03,1,Cloud,10.0,96%,88.0,On-Time
+S01,1,Data Science,8.5,92%,78.0,On-Time
+S04,2,Data Science,12.0,95%,115.0,Late
+S05,2,Web Dev,,78%,64.0,Late
+S06,2,,4.5,70%,,Missing
+S07,3,Cloud,9.0,90%,84.0,On-Time
+S08,3,Data Science,11.5,88%,91.0,On-Time
+S09,3,Web Dev,5.0,82%,69.0,Late

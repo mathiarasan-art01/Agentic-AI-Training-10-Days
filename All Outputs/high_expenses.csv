@@ -1,0 +1,136 @@
+date,department,category,amount
+2026-03-28,Customer Support,Software,11429
+2026-02-06,IT,Cloud Services,11331
+2026-02-06,Marketing,Design,11070
+2026-02-05,Customer Support,Training,10953
+2026-01-23,Operations,Logistics,10944
+2026-02-05,Finance,Office Supplies,10836
+2026-03-02,Operations,Utilities,10611
+2026-03-01,Marketing,Design,10489
+2026-03-24,Finance,Audit,10371
+2026-03-29,Operations,Equipment,9751
+2026-03-06,Marketing,Social Media,9623
+2026-03-03,IT,Hardware,9330
+2026-01-27,Sales,Promotions,9252
+2026-01-18,IT,Cloud Services,9099
+2026-02-25,Operations,Maintenance,8775
+2026-02-22,Operations,Logistics,8748
+2026-03-26,Sales,Sales Materials,8645
+2026-03-05,Finance,Utilities,8615
+2026-02-12,Customer Support,Software,8559
+2026-02-22,HR,Training,8347
+2026-01-13,HR,Training,8215
+2026-03-25,Marketing,Social Media,8180
+2026-02-06,Customer Support,Office Supplies,8119
+2026-03-18,Finance,Audit,8040
+2026-03-06,Operations,Utilities,7846
+2026-03-04,Marketing,Events,7474
+2026-01-24,Customer Support,Telecom,7407
+2026-03-03,Customer Support,Office Supplies,7382
+2026-03-15,IT,Maintenance,6924
+2026-01-17,HR,Stationery,6918
+2026-02-18,Marketing,Advertising,6902
+2026-02-27,IT,Maintenance,6526
+2026-01-29,HR,Stationery,6494
+2026-01-09,Marketing,Social Media,6367
+2026-02-23,Customer Support,Office Supplies,6298
+2026-02-07,HR,Training,5970
+2026-01-23,IT,Hardware,5970
+2026-03-22,HR,Recruitment,5798
+2026-03-15,Finance,Audit,5723
+2026-01-31,Operations,Utilities,5573
+2026-01-14,IT,Cloud Services,5293
+2026-03-12,Operations,Logistics,5222
+2026-02-05,HR,Training,4947
+2026-02-09,Customer Support,Software,4711
+2026-02-25,HR,Stationery,4527
+2026-02-15,Operations,Equipment,4494
+2026-02-03,Marketing,Social Media,4475
+2026-03-20,Sales,Travel,4440
+2026-01-15,Marketing,Advertising,4435
+2026-02-23,Marketing,Advertising,4414
+2026-02-19,Marketing,Social Media,4387
+2026-01-12,Sales,Client Meetings,4305
+2026-01-12,Marketing,Design,4263
+2026-02-01,Customer Support,Training,4218
+2026-03-15,Customer Support,Telecom,4062
+2026-03-22,Marketing,Design,4056
+2026-02-10,Operations,Maintenance,4021
+2026-01-15,IT,Cloud Services,4020
+2026-03-19,Sales,Promotions,3969
+2026-01-30,IT,Hardware,3921
+2026-03-21,IT,Hardware,3888
+2026-03-11,Sales,Sales Materials,3764
+2026-01-16,HR,Training,3741
+2026-01-24,HR,Recruitment,3718
+2026-01-08,Operations,Utilities,3696
+2026-01-25,Finance,Office Supplies,3671
+2026-03-18,Sales,Promotions,3638
+2026-02-22,HR,Training,3637
+2026-02-25,Sales,Travel,3564
+2026-02-26,Finance,Bank Charges,3546
+2026-03-21,Marketing,Design,3519
+2026-02-13,Customer Support,Telecom,3459
+2026-03-20,IT,Maintenance,3432
+2026-03-02,Marketing,Events,3402
+2026-02-03,HR,Training,3370
+2026-02-25,Sales,Promotions,3288
+2026-02-07,Sales,Travel,3267
+2026-03-16,Operations,Logistics,3241
+2026-01-21,Customer Support,Training,3196
+2026-01-29,HR,Training,3192
+2026-02-10,IT,Software,3048
+2026-01-04,Operations,Equipment,3001
+2026-01-06,Sales,Promotions,2930
+2026-02-03,Operations,Maintenance,2821
+2026-01-25,IT,Hardware,2787
+2026-02-06,Operations,Equipment,2691
+2026-02-20,Marketing,Design,2655
+2026-02-04,Operations,Maintenance,2646
+2026-01-05,IT,Software,2645
+2026-01-30,Sales,Promotions,2548
+2026-02-05,HR,Travel,2507
+2026-01-06,Customer Support,Office Supplies,2500
+2026-01-04,Finance,Bank Charges,2500
+2026-01-02,HR,Travel,2500
+2026-01-12,HR,Recruitment,2500
+2026-01-21,Operations,Utilities,2500
+2026-01-21,Marketing,Advertising,2500
+2026-01-16,HR,Training,2500
+2026-01-11,Finance,Audit,2500
+2026-01-22,Marketing,Events,2500
+2026-01-28,Sales,Sales Materials,2500
+2026-01-28,Marketing,Events,2500
+2026-01-30,Sales,Travel,2500
+2026-02-22,HR,Travel,2500
+2026-02-21,Operations,Utilities,2500
+2026-02-18,Sales,Promotions,2500
+2026-02-03,IT,Software,2500
+2026-01-31,IT,Software,2500
+2026-02-05,Finance,Bank Charges,2500
+2026-02-06,Customer Support,Training,2500
+2026-02-06,Sales,Client Meetings,2500
+2026-02-24,Customer Support,Training,2500
+2026-02-26,Customer Support,Training,2500
+2026-02-22,IT,Maintenance,2500
+2026-02-23,Marketing,Events,2500
+2026-02-28,Finance,Office Supplies,2500
+2026-02-27,Customer Support,Software,2500
+2026-02-26,Operations,Utilities,2500
+2026-02-27,Customer Support,Office Supplies,2500
+2026-03-03,HR,Stationery,2500
+2026-03-04,HR,Travel,2500
+2026-03-02,IT,Hardware,2500
+2026-03-02,Finance,Audit,2500
+2026-03-10,Marketing,Social Media,2500
+2026-03-10,Customer Support,Training,2500
+2026-03-14,Customer Support,Office Supplies,2500
+2026-03-12,Finance,Office Supplies,2500
+2026-03-19,Customer Support,Telecom,2500
+2026-03-18,Customer Support,Telecom,2500
+2026-03-16,Sales,Client Meetings,2500
+2026-03-22,Operations,Equipment,2500
+2026-03-23,Marketing,Events,2500
+2026-03-25,Sales,Sales Materials,2500
+2026-03-29,Operations,Maintenance,2500
+2026-03-31,Operations,Utilities,2500
